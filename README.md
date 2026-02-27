@@ -1,4 +1,4 @@
-# 🌍 GrowKart – Hybrid Local Marketplace Platform
+#  GrowKart – Hybrid Local Marketplace Platform
 
 GrowKart is a full-stack hybrid marketplace platform that enables local entrepreneurs to sell products and offer home-based services digitally through one unified system.
 
@@ -12,7 +12,7 @@ GrowKart empowers small local businesses by giving them a digital presence, book
 
 ---
 
-## 🚀 Problem Statement
+##  Problem Statement
 
 Many local businesses lack:
 
@@ -26,7 +26,7 @@ GrowKart provides a scalable digital ecosystem to bridge this gap.
 
 ---
 
-## 🎯 Platform Objectives
+## Platform Objectives
 
 - Build a hybrid marketplace (Products + Services)
 - Provide merchant dashboards
@@ -36,9 +36,9 @@ GrowKart provides a scalable digital ecosystem to bridge this gap.
 
 ---
 
-# 👥 User Roles
+#  User Roles
 
-## 1️⃣ Super Admin
+## 1️. Super Admin
 
 - Approves or rejects merchants
 - Reviews identity documents
@@ -49,7 +49,7 @@ GrowKart provides a scalable digital ecosystem to bridge this gap.
 
 ---
 
-## 2️⃣ Merchant (Product / Service / Both)
+## 2️. Merchant (Product / Service / Both)
 
 During registration, merchant selects:
 
@@ -68,7 +68,7 @@ Merchants can:
 
 ---
 
-## 3️⃣ Customer
+## 3️. Customer
 
 Customers can:
 
@@ -82,11 +82,11 @@ Customers can:
 
 ---
 
-# 🔐 Merchant Verification System
+# Merchant Verification System
 
 Instead of heavy legal business registration, GrowKart uses a Trust-Based Verification Model.
 
-## ✅ Mandatory Verification (Option 1) - Optional
+## Mandatory Verification (Option 1) - Optional
 
 - Phone OTP verification
 - Email verification
@@ -103,7 +103,7 @@ Only approved merchants are visible to customers.
 
 ---
 
-## 🌐 Social Proof Verification - Mandatory
+## Social Proof Verification - Mandatory
 
 Merchants can choose provide:
 
@@ -120,16 +120,16 @@ Admin reviews and verifies legitimacy.
 
 To build customer confidence:
 
-### 🟢 Verified Merchant
+### Verified Merchant
 - Phone verified
 - Email verified
 - ID uploaded
 - Approved by admin
 
-### 🔵 Social Verified
+### Social Verified
 - Social links verified by admin
 
-### ⭐ Trusted Merchant
+###  Trusted Merchant
 - 20+ successful orders
 - 4+ rating average
 
@@ -181,7 +181,7 @@ Supported Categories:
 
 ---
 
-# 💳 Payment Integration
+# Payment Integration
 
 - Razorpay / Stripe
 - Card / UPI / Net Banking
@@ -191,7 +191,7 @@ Supported Categories:
 
 ---
 
-# 📊 Dashboard Features
+#  Dashboard Features
 
 ## Merchant Dashboard
 
@@ -212,7 +212,7 @@ Supported Categories:
 
 ---
 
-# 🧱 Database Collections
+# Database Collections
 
 - Users
 - Merchants
@@ -227,7 +227,7 @@ Supported Categories:
 
 ---
 
-# 🏗️ Tech Stack
+# Tech Stack
 
 ## Frontend
 - React.js vite
@@ -248,7 +248,7 @@ Supported Categories:
 
 ---
 
-# 🔄 System Architecture
+# System Architecture
 
 React Frontend  
 ↓  
@@ -262,7 +262,7 @@ Payment Gateway
 
 ---
 
-# 🔄 Workflow Overview
+#  Workflow Overview
 
 ## 🛍 Product Purchase Flow
 
@@ -276,7 +276,7 @@ Payment Gateway
 
 ---
 
-## 🛠 Service Booking Flow
+## Service Booking Flow
 
 1. Customer selects service  
 2. Chooses date & time slot  
@@ -287,7 +287,7 @@ Payment Gateway
 
 ---
 
-# 🔒 Security Features
+#  Security Features
 
 - Role-based authentication
 - JWT-based login system
@@ -298,7 +298,7 @@ Payment Gateway
 
 ---
 
-# 🌟 Future Enhancements
+#  Future Enhancements
 
 - AI-based recommendation engine
 - Real-time notifications (Socket.io)
